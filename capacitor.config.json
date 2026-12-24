@@ -1,0 +1,10 @@
+{
+  "appId": "com.xanime.plus",
+  "appName": "XAnime+",
+  "webDir": "www",
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}
